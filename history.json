@@ -1,6 +1,6 @@
 {
   "repository": "demoshang/pinyin-annotator",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "points": [
     {
       "date": "2026-12-04",
@@ -40,6 +40,10 @@
     },
     {
       "date": "2026-12-13",
+      "stars": 0
+    },
+    {
+      "date": "2026-12-14",
       "stars": 0
     }
   ]
